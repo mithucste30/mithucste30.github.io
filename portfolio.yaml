@@ -96,10 +96,10 @@ profile:
         Builds the internal services other teams depend on — identity and SSO, API contracts, and the migrations, runbooks, and IaC modules that make a platform safe to build on. AI-native workflow (Claude Code, Codex, agent-based development).
     - source: allchrono
       text: >-
-        Hands-on lead engineer, 12+ years in production. Currently Founding Platform Engineer at BareMetalCloud, working directly with the founder-CEO and owning the application layer end-to-end; previously Infrastructure Lead at Kahf and Software Architect at MonstarLab, where I led 15+ engineers and still shipped code. Go, Node.js (NestJS, TypeScript), Ruby on Rails, and Python; AWS in production since 2015, GCP (Compute Engine, Pub/Sub, Speech-to-Text), Azure, and bare-metal Kubernetes. Note: 2022–2025 engagements were part-time or concurrent roles, labelled below; Kahf to BareMetalCloud (Mar–Apr 2026) was a two-month handover.
+        Hands-on lead engineer, 12+ years in production. Most recently Infrastructure Lead / Platform Engineer at Kahf, owning the platform under 10+ production services across 3 product lines; previously Software Architect at BitByte and, for seven years at MonstarLab, Backend Lead / Software Architect leading 15+ engineers while still shipping code. Go, Node.js (NestJS, TypeScript), Ruby on Rails, and Python; AWS in production since 2015, GCP (Pub/Sub, Speech-to-Text), Azure, and bare-metal Kubernetes. Note: 2022–2025 engagements were part-time or concurrent roles, labelled below.
     - source: allchrono
       text: >-
-        Owns the application layer and the platform underneath it: ~200 API endpoints across 16 bounded domains with event-driven job orchestration; a credential layer designed against a STRIDE threat model; IAM, Vault, Kyverno, and WAF hardening with SLO-driven observability and primary on-call; 100+ Terraform/Ansible modules and audit-ready GitOps delivery that cut infrastructure cost 60%+. AI-native setup (Claude Code, Codex, MCP servers) held to the same tests and CI gates as hand-written code.
+        Owns the application layer and the platform underneath it: NestJS (TypeScript) services with DDD module boundaries, guards, and interceptors at Bitcommerce and platform tooling in Go and NestJS at Kahf; design-time STRIDE threat modelling turned into Kyverno and network policies and audit-log detections; SLO-driven observability with primary on-call; 100+ Terraform/Ansible modules and audit-ready GitOps delivery that cut infrastructure cost 60%+. AI-native setup (Claude Code, Codex, MCP servers) held to the same tests and CI gates as hand-written code.
 
 skills:
   - category: Analytics & Data Warehousing
@@ -181,7 +181,7 @@ skills:
 experience:
   - company: BareMetalCloud
     roles:
-      - {title: Founding Platform Engineer, sources: [fieldnation, cognizant, shikho, datapilot, strativ, kagi, allchrono]}
+      - {title: Founding Platform Engineer, sources: [fieldnation, cognizant, shikho, datapilot, strativ, kagi]}
       - {title: Senior Platform Engineer, sources: [source, oneleet, optimizely, optimizely_ssc, oscilar, greenbone, opensc]}
       - {title: Senior Platform Engineer & Fullstack Architect, sources: [exnaton]}
       - {title: Senior Backend Engineer, sources: [zipdev]}
@@ -193,31 +193,31 @@ experience:
       Greenfield founding-engineer role: designed and built a bare-metal cloud and application platform for AI agents from scratch — the compute layer agents provision, deploy isolated workloads on, and self-manage at runtime through purpose-built APIs.
     highlights:
       - text: "Founding engineer working directly with the founder-CEO on a greenfield cloud and application platform built for AI agents; led the discovery, definition, and delivery of ~200 REST API endpoints across 16 bounded domains in Go (Fiber) with a React frontend on PostgreSQL, TimescaleDB, and Redis, defining the service contracts, per-tenant quotas, usage metering, and error model that product teams and agents build on, shipping at high velocity using AI-native (Claude Code) development workflows"
-        sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, fieldnation, cognizant, shikho, strativ, kagi, allchrono]
+        sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, fieldnation, cognizant, shikho, strativ, kagi]
       - text: "Closed the managed-database epic: shipped PostgreSQL 1.1.0 and MariaDB 1.0.0/1.1.0 on operator-native CRDs — a reconciled Database/User/Grant surface with escrowed per-user secrets — and proved MariaDB point-in-time recovery live with a recovery drill that restored every pre-target row and rejected the poison rows; the catalog mirror carries the SQL grammar behind a key-loss battery, and the create-only provisioning law is wired end to end"
         sources: [source]
       - text: "Hardened the verification-drill subsystem end to end — BYOV agent install fallback (checksum-verified binary transfer over ssh, systemd unit restart handling, stale-identity cleanup, redacted evidence logs) and enrollment-token fixes across the import/install/restart paths — and shipped the usage-metering guard (per-org cache, limiter, drill, telemetry) plus deploy-lane seal stamps and zero-agent tunnel status on the status page"
         sources: [source]
       - text: "Full-stack ownership end to end: designed the API surface and service boundaries in Go, built the React/TypeScript frontend consuming them, and ran the services in production with Prometheus metrics and alerting"
         sources: [strativ]
-      - text: "Runs an AI-native development setup daily (Claude Code, Codex, MCP servers, agent skills) and built the platform as a testable E2E product — table-driven Go unit tests, integration tests against real cloud-provider SDKs, and CI gates running the full suite per change, so AI-assisted code ships under the same review bar as hand-written code"
-        sources: [greenbone, strativ, allchrono]
+      - text: "Built the platform as a testable E2E product — table-driven Go unit tests, integration tests against real cloud-provider SDKs, and CI gates running the full suite per change"
+        sources: [greenbone, strativ]
       - text: "Designed and optimized PostgreSQL schemas and TimescaleDB hypertables for high-volume VM-state, agent telemetry, and job-step tracking data, tuned for append-heavy, low-latency writes"
         sources: [oscilar, oneleet, greenbone]
       - text: "Built a unified multi-cloud provider abstraction with hands-on integration across all three major clouds — AWS EC2, GCP Compute Engine, Azure VMs, and bare-metal/VPS providers (Contabo, Multipass), with live credential validation, encrypted secret storage, per-provider options APIs (regions, instance types, images), capacity planning, and per-tenant quota enforcement"
-        sources: [source, oneleet, optimizely, exnaton, opensc, shikho, datapilot, kagi, allchrono]
+        sources: [source, oneleet, optimizely, exnaton, opensc, shikho, datapilot, kagi]
       - text: "Owned infrastructure-as-code and automation for the platform: Terraform modules for reproducible environments, multi-platform container builds (Docker/Helm), and Python/Bash provisioning tooling"
         sources: [opensc]
-      - text: "Engineered an application platform provisioning hard-isolated runtime environments on bare-metal nodes, abstracting k3s, k0s, and MicroK8s behind a common interface — Asynq job orchestration and a distributed state machine built for diagnosability, parallel provisioning, JIT node joining, HA multi-master topology, handling 30+ concurrency edge cases across distributed backend instances"
-        sources: [source, oneleet, exnaton, oscilar, greenbone, opensc, shikho, datapilot, strativ, kagi, allchrono]
+      - text: "Engineered an application platform provisioning hard-isolated runtime environments on bare-metal nodes, abstracting k3s, k0s, and MicroK8s behind a common interface — parallel provisioning, JIT node joining, HA multi-master topology, handling 30+ concurrency edge cases across distributed backend instances"
+        sources: [source, oneleet, exnaton, oscilar, greenbone, opensc, shikho, datapilot, strativ, kagi]
       - text: "Built a cross-cloud overlay/mesh network (provider-agnostic: VPC, mesh, auto network types) enabling secure VM-to-VM connectivity across heterogeneous clouds, with Envoy proxy providing unified routing across the fleet"
-        sources: [source, exnaton, datapilot, kagi, allchrono]
-      - text: "Designed a reverse-tunnel agent system for remote management — agents run inside user compute with zero inbound ports and the platform dials back on demand; covers multi-platform binary distribution (Helm, curl-install), capability discovery, heartbeat health monitoring, and a cryptographically safe token-exchange registration handshake so agents join without long-lived shared secrets"
-        sources: [source, shikho, datapilot, strativ, kagi, allchrono]
-      - text: "Designed the agent credential layer against SSRF, replay, and key-compromise threats (STRIDE); built the platform's own API credential and token layer and implemented multi-tenant isolation and security: API-key issuance with rotation grace periods and emergency revocation, HMAC-signed requests with nonce replay protection, a token-exchange registration handshake for agents, envelope encryption (KEK/DEK, AES-256-GCM) for field-level data, a zero-knowledge vault with Argon2id key derivation, SSRF protection, HMAC message signing with nonce replay protection, and API-key lifecycle management with rotation grace periods and emergency revocation"
-        sources: [source, oneleet, oscilar, greenbone, opensc, cognizant, shikho, datapilot, strativ, kagi, allchrono]
+        sources: [source, exnaton, datapilot, kagi]
+      - text: "Designed a reverse-tunnel agent system for remote management — agents run inside user compute with zero inbound ports and the platform dials back on demand; covers multi-platform binary distribution (Helm, curl-install), capability discovery, heartbeat health monitoring, and cryptographically safe token-exchange registration"
+        sources: [source, shikho, datapilot, strativ, kagi]
+      - text: "Built the platform's own API credential and token layer and implemented multi-tenant isolation and security: API-key issuance with rotation grace periods and emergency revocation, HMAC-signed requests with nonce replay protection, a token-exchange registration handshake for agents, envelope encryption (KEK/DEK, AES-256-GCM) for field-level data, a zero-knowledge vault with Argon2id key derivation, SSRF protection, HMAC message signing with nonce replay protection, and API-key lifecycle management with rotation grace periods and emergency revocation"
+        sources: [source, oneleet, oscilar, greenbone, opensc, cognizant, shikho, datapilot, strativ, kagi]
       - text: "Implemented observability end-to-end: Prometheus metrics across agent connections, VM states, and tunnel operations; distributed tracing; PagerDuty/Slack alerting with severity-based routing; TimescaleDB-backed job step tracking for diagnosability; treated reliability as a product feature with SLOs and incident runbooks"
-        sources: [source, oneleet, exnaton, oscilar, opensc, shikho, datapilot, kagi, allchrono]
+        sources: [source, oneleet, exnaton, oscilar, opensc, shikho, datapilot, kagi]
       - text: "Built queue-based job orchestration with Asynq (distributed job queues) and a distributed state machine designed for diagnosability and recovery, handling 30+ concurrency edge cases across distributed backend instances — heavy concurrent Go using goroutines, channels, and context cancellation"
         sources: [source, oneleet, oscilar, greenbone, cognizant, strativ]
       - text: "Practiced clean code and rigorous code review on a public-API surface: REST contracts, versioning, and error models consumed by external integrators"
@@ -233,30 +233,30 @@ experience:
     projects:
       - name: Multi-cloud substrate
         highlights:
-          - {text: "Unified provider abstraction across AWS, GCP, Azure, and bare-metal/VPS with encrypted credential management and per-tenant quota", sources: [source, oneleet, optimizely, exnaton, kagi, allchrono]}
-        sources: [source, oneleet, optimizely, exnaton, kagi, allchrono]
+          - {text: "Unified provider abstraction across AWS, GCP, Azure, and bare-metal/VPS with encrypted credential management and per-tenant quota", sources: [source, oneleet, optimizely, exnaton, kagi]}
+        sources: [source, oneleet, optimizely, exnaton, kagi]
       - name: Isolated runtime environments for agents
         highlights:
-          - {text: "Hard-isolated environments on bare-metal abstracting k3s/k0s/MicroK8s, handling 30+ concurrency edge cases", sources: [source, exnaton, kagi, allchrono]}
-        sources: [source, exnaton, kagi, allchrono]
+          - {text: "Hard-isolated environments on bare-metal abstracting k3s/k0s/MicroK8s, handling 30+ concurrency edge cases", sources: [source, exnaton, kagi]}
+        sources: [source, exnaton, kagi]
       - name: Cross-cloud mesh networking
         highlights:
-          - {text: "Provider-agnostic overlay network with Envoy proxy for unified routing across heterogeneous clouds", sources: [source, exnaton, kagi, allchrono]}
-        sources: [source, exnaton, kagi, allchrono]
+          - {text: "Provider-agnostic overlay network with Envoy proxy for unified routing across heterogeneous clouds", sources: [source, exnaton, kagi]}
+        sources: [source, exnaton, kagi]
       - name: Agent-based remote management (reverse tunnel)
         highlights:
-          - {text: "Zero-inbound-port reverse-tunnel agent with heartbeat, capability discovery, and token-exchange registration", sources: [source, kagi, allchrono]}
-        sources: [source, kagi, allchrono]
+          - {text: "Zero-inbound-port reverse-tunnel agent with heartbeat, capability discovery, and token-exchange registration", sources: [source, kagi]}
+        sources: [source, kagi]
       - name: Multi-tenant security and zero-knowledge vault
         highlights:
-          - {text: "Envelope encryption, Argon2id vault, HMAC nonce-replay protection, SSRF protection, API-key rotation and revocation", sources: [source, oneleet, oscilar, greenbone, kagi, allchrono]}
-        sources: [source, oneleet, oscilar, greenbone, kagi, allchrono]
+          - {text: "Envelope encryption, Argon2id vault, HMAC nonce-replay protection, SSRF protection, API-key rotation and revocation", sources: [source, oneleet, oscilar, greenbone, kagi]}
+        sources: [source, oneleet, oscilar, greenbone, kagi]
       - name: Managed databases (PostgreSQL & MariaDB)
         highlights:
           - {text: "Operator-native CRDs with a reconciled Database/User/Grant surface, escrowed per-user secrets, and live-proven MariaDB point-in-time recovery via recovery drills", sources: [source]}
         sources: [source]
     stack: [Golang (Fiber/Echo/Gin), Ruby on Rails 7, Python, JavaScript, TypeScript, React, Next.js, REST APIs, PostgreSQL, MariaDB, TimescaleDB, Redis, Asynq, Sidekiq, ActionCable, Stimulus JS, Tailwind CSS, k3s, k0s, MicroK8s, Docker, Helm, Terraform, AWS SDK, GCP SDK, Azure SDK, Envoy Proxy, Cloudflare Tunnels, Overlay Networking, OpenSearch, Prometheus, Distributed Tracing, Claude Code, Codex, Node.js]
-    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, datapilot, strativ, kagi, allchrono]
+    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, datapilot, strativ, kagi]
 
   - company: Kahf
     roles:
@@ -271,7 +271,7 @@ experience:
     description: >-
       Operated a multi-cloud platform hosting production services across multiple product lines, with full ownership of infrastructure, observability, DevSecOps, and developer experience.
     highlights:
-      - text: "Owned the full platform lifecycle on Hetzner bare-metal and OVHcloud hosting 10+ production services across 3 distinct product lines — operated the Azure AKS-based estate, then led its cloud transformation to bare-metal Kubernetes, reducing infrastructure cost 60%+ vs Azure AKS while maintaining 99.9%+ platform availability and setting the delivery, security, and on-call standards every service was held to"
+      - text: "Owned the full platform lifecycle at a consumer-app startup on Hetzner bare-metal and OVHcloud hosting 10+ production services across 3 distinct product lines — led the platform team, operated the Azure AKS-based estate, then led its cloud transformation to bare-metal Kubernetes, reducing infrastructure cost 60%+ vs Azure AKS while maintaining 99.9%+ platform availability and setting the delivery, security, and on-call standards every service was held to"
         sources: [source, oneleet, optimizely, exnaton, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, kagi, allchrono]
       - text: "Established a GitOps-driven delivery workflow using self-hosted GitLab CI/CD and Helm, with a private container registry so every production change traces to a merge request, enabling fully automated, auditable deployments across production, staging, and development"
         sources: [source, exnaton, zipdev, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
@@ -283,13 +283,18 @@ experience:
         sources: [source, optimizely, shikho, audacity, datapilot, kagi, allchrono]
       - text: "Rolled out centralized identity on Zitadel (OIDC/OAuth 2.0) across 10+ production services and 3 product lines — configured clients and redirect flows, enforced MFA login policies, and placed Traefik OIDC middleware in front to validate JWTs against the IdP's JWKS with issuer/audience checks — alongside DevSecOps controls: Kyverno policy-as-code (pod security standards, resource validation), HashiCorp Vault and k8s-replicator for secret management, RBAC, and network policies"
         sources: [source, oneleet, exnaton, oscilar, opensc, shikho, audacity, datapilot, kagi, allchrono]
+      - text: "Ran design-time threat modelling (STRIDE) for services onboarding onto the platform and turned it into controls — Kyverno policies, network policies, IAM boundaries — and detections: Kubernetes audit-log and Vault access alerts on Loki with PagerDuty escalation"
+        sources: [allchrono]
+
+      - text: "Wrote platform tooling in Go and Node.js (NestJS, TypeScript): Kubernetes operators and internal APIs the product teams used to deploy and operate their services, plus 30+ Bash/Python scripts for provisioning, backups, restore verification, and alerting — built with an AI-native workflow (Claude Code, Codex) held to the same code review and CI gates as hand-written code"
+        sources: [allchrono]
       - text: "Migrated existing user accounts into the IdP (Zitadel) with a staged cutover, legacy-login fallback, and pre/post reconciliation of accounts"
         sources: [kagi]
       - text: "Set org-wide platform governance standards: 100+ Terraform and Ansible modules as reusable IaC and 30+ Bash/Python automation scripts covering provisioning, data migration, backup/restore, restore verification, and health monitoring, with runbook/SOP documentation for every production service"
         sources: [source, optimizely, exnaton, opensc, shikho, audacity, datapilot, kagi, allchrono]
       - text: "Implemented multiple Kubernetes operators and platform tooling in Golang to automate repetitive operations and improve developer experience for the engineering team"
         sources: [source, oneleet, oscilar, greenbone, shikho, audacity, datapilot, strativ, kagi, allchrono]
-    stack: [Golang, Ruby on Rails 6-7, Python, Bash, PostgreSQL (CloudNativePG), Redis, Sidekiq, Terraform, Ansible, Helm, GitOps, GitLab CI/CD, MicroK8s, Kubernetes, Traefik, Cert-Manager, Prometheus, Grafana, Loki, Tempo, CloudNativePG, MariaDB Operator, MongoDB, OpenEBS, Kyverno, Zitadel, KEDA, Docker]
+    stack: [Golang, Ruby on Rails 6-7, Python, Bash, PostgreSQL (CloudNativePG), Redis, Sidekiq, Terraform, Ansible, Helm, GitOps, GitLab CI/CD, MicroK8s, Kubernetes, Traefik, Cert-Manager, Prometheus, Grafana, Loki, Tempo, CloudNativePG, MariaDB Operator, MongoDB, OpenEBS, Kyverno, Zitadel, KEDA, Docker, Node.js (NestJS)]
     sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
 
   - company: BitByte Technology
@@ -312,7 +317,7 @@ experience:
         sources: [source, cognizant, shikho, kagi, allchrono]
       - text: "Architected Bitcommerce using Ruby on Rails with the Spree extension, designing multi-tenant architecture (apartment gem) for per-shop data isolation while maintaining shared core platform code"
         sources: [zipdev]
-      - text: "Architected Bitcommerce, a multi-tenant e-commerce SaaS builder, on NestJS (TypeScript): DDD module boundaries per bounded context, auth guards enforcing tenant isolation, interceptors for validation, audit logging, and correlation IDs, and event-driven integration with the commerce core via NestJS event emitters and Redis-backed queues"
+      - text: "Architected Bitcommerce, a multi-tenant e-commerce SaaS builder, on NestJS (TypeScript): DDD module boundaries per bounded context, auth guards enforcing tenant isolation, interceptors for validation, audit logging, and correlation IDs, and event-driven integration with the commerce core via NestJS event emitters and Redis-backed queues, and jest unit and e2e tests over guards, interceptors, and payment webhook handlers"
         sources: [allchrono]
 
       - text: "Built the Next.js (App Router, React Server Components) storefront and admin: server-rendered catalog and product pages for SEO and Core Web Vitals, client components only where interactivity required"
