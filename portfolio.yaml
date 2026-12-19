@@ -5,7 +5,7 @@
 # Every highlight / skill / summary is tagged with its source CV(s).
 # Consumed downstream by the frontend builder skill (FE not generated here).
 version: 1
-last_updated: 2026-12-16
+last_updated: 2026-12-19
 
 source_key:
   source: "source/cv_original.md"
@@ -24,6 +24,7 @@ source_key:
   datapilot: "companies/data-pilot-recruiter/principal_devops_engineer/cv.md"
   strativ: "companies/strativ/full_stack_go_developer/cv.md"
   kagi: "companies/kagi/senior_platform_engineer/cv.md"
+  allchrono: "companies/allchrono/lead_rnd_platform_engineer/cv.md"
 
 profile:
   name: MD MAZHARUL ISLAM
@@ -93,6 +94,12 @@ profile:
     - source: kagi
       text: >-
         Builds the internal services other teams depend on — identity and SSO, API contracts, and the migrations, runbooks, and IaC modules that make a platform safe to build on. AI-native workflow (Claude Code, Codex, agent-based development).
+    - source: allchrono
+      text: >-
+        Hands-on lead engineer, 12+ years in production. Currently Founding Platform Engineer at BareMetalCloud, working directly with the founder-CEO and owning the application layer end-to-end; previously Infrastructure Lead at Kahf and Software Architect at MonstarLab, where I led 15+ engineers and still shipped code. Go, Node.js (NestJS, TypeScript), Ruby on Rails, and Python; AWS in production since 2015, GCP (Compute Engine, Pub/Sub, Speech-to-Text), Azure, and bare-metal Kubernetes. Note: 2022–2025 engagements were part-time or concurrent roles, labelled below; Kahf to BareMetalCloud (Mar–Apr 2026) was a two-month handover.
+    - source: allchrono
+      text: >-
+        Owns the application layer and the platform underneath it: ~200 API endpoints across 16 bounded domains with event-driven job orchestration; a credential layer designed against a STRIDE threat model; IAM, Vault, Kyverno, and WAF hardening with SLO-driven observability and primary on-call; 100+ Terraform/Ansible modules and audit-ready GitOps delivery that cut infrastructure cost 60%+. AI-native setup (Claude Code, Codex, MCP servers) held to the same tests and CI gates as hand-written code.
 
 skills:
   - category: Analytics & Data Warehousing
@@ -101,47 +108,47 @@ skills:
 
   - category: AI Tools & AI-Native Development
     items: [Claude Code, Codex, Agent-Based Workflows, Multi-Agent Systems, MCP Servers, AI-Native SDLC, AI Pair Programming, Prompt Engineering, RAG Workflows, Vector Databases, Embedding Services, LLM Output Optimization, Agent Skills, Designing Agent Platforms, Context Engineering, Agentic Coding Workflows, LLM Integrations in Production, Agent Runtime Platforms]
-    sources: [source, exnaton, optimizely, zipdev, shikho, strativ, kagi]
+    sources: [source, exnaton, optimizely, zipdev, shikho, strativ, kagi, allchrono]
 
   - category: Backend Development & APIs
-    items: [Golang (Fiber, Echo, Gin), Go Concurrency (Goroutines, Channels, Context), API Contracts & Versioning, Ruby on Rails (3-7), Monolith Architecture, Service Objects, Rails Engines, Python, Node.js, JavaScript, TypeScript, PHP, Java (8/11/17/21), Java Spring Boot, Spring MVC, Spring Data JPA, Spring Security (OAuth2/JWT), Hibernate/JPA, Swift (Vapor), C#, Maven, Gradle, REST API Design, RESTful APIs, JSON:API, GraphQL, Microservices Architecture, Distributed Systems Design, Service Boundary Design, Data Pipelines, Apache Airflow / Workflow Orchestration Concepts, Monolith-to-Microservices Decomposition, API Documentation & Error Design, Usage Metering]
-    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, strativ, kagi]
+    items: [Golang (Fiber, Echo, Gin), Go Concurrency (Goroutines, Channels, Context), API Contracts & Versioning, Ruby on Rails (3-7), Monolith Architecture, Service Objects, Rails Engines, Python, Node.js, JavaScript, TypeScript, PHP, Java (8/11/17/21), Java Spring Boot, Spring MVC, Spring Data JPA, Spring Security (OAuth2/JWT), Hibernate/JPA, Swift (Vapor), C#, Maven, Gradle, REST API Design, RESTful APIs, JSON:API, GraphQL, Microservices Architecture, Distributed Systems Design, Service Boundary Design, Data Pipelines, Apache Airflow / Workflow Orchestration Concepts, Monolith-to-Microservices Decomposition, API Documentation & Error Design, Usage Metering, NestJS, NestJS Guards / Interceptors / Pipes / Event Emitters, Domain-Driven Design (Bounded Contexts), Multi-Tenant SaaS, Audit Logging]
+    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
 
   - category: Frontend Development
-    items: [React.js, Next.js, AngularJS (1 & 2), JavaScript, TypeScript, Stimulus JS, Hotwire, Turbo, Tailwind CSS, ERB, View Components, WebSocket, Server-Sent Events (SSE), HTML5, CSS3, D3.js, Data Visualization, Component Libraries]
-    sources: [source, exnaton, optimizely, zipdev, greenbone, shikho, audacity, strativ, kagi]
+    items: [React.js, Next.js, AngularJS (1 & 2), JavaScript, TypeScript, Stimulus JS, Hotwire, Turbo, Tailwind CSS, ERB, View Components, WebSocket, Server-Sent Events (SSE), HTML5, CSS3, D3.js, Data Visualization, Component Libraries, React Server Components (RSC), SSR/ISR, SEO & Core Web Vitals]
+    sources: [source, exnaton, optimizely, zipdev, greenbone, shikho, audacity, strativ, kagi, allchrono]
 
   - category: Databases
     items: [PostgreSQL (Schema Design, Query Optimization, Indexing, Connection Pooling, Replication, CloudNativePG, WAL Archiving, Barman), TimescaleDB, MySQL, MongoDB, Redis, DynamoDB, Cassandra, Neo4j, Vector Databases, OpenSearch, Elasticsearch, Live Platform & Datastore Migration, Identity & User Migration (Staged Cutover, Reconciliation)]
-    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, cognizant, shikho, audacity, strativ, kagi]
+    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, cognizant, shikho, audacity, strativ, kagi, allchrono]
 
   - category: Messaging, Streaming & Background Processing
     items: [Apache Kafka, RabbitMQ, AWS SQS/SNS, Redis Pub/Sub, Asynq (Distributed Job Queues), Sidekiq, Resque, ActiveJob, Event-Driven Design, Distributed Systems, Dead Letter Queues, Retry Logic, Real-Time Streaming, Asynchronous Job Processing]
-    sources: [source, oneleet, exnaton, zipdev, oscilar, greenbone, cognizant, shikho, audacity, strativ, kagi]
+    sources: [source, oneleet, exnaton, zipdev, oscilar, greenbone, cognizant, shikho, audacity, strativ, kagi, allchrono]
 
   - category: Observability & SRE
     items: [Prometheus, Grafana, CloudWatch, Loki, Tempo, Datadog, New Relic, ELK Stack, PagerDuty, Alertmanager, Pyroscope, cAdvisor, BotKube, Custom Metrics Exporters, Distributed Tracing, SLO/SLA Definition, SLO Dashboards, Alerting Runbooks, Incident Management, On-Call, Post-Mortems, Capacity Planning, Cost Modelling, Disaster Recovery & Business Continuity, Automated Restore Verification, HA Failover, Production Readiness Reviews]
-    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, shikho, audacity, datapilot, kagi]
+    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, shikho, audacity, datapilot, kagi, allchrono]
 
   - category: Cloud Platforms
     items: [AWS (EKS, ECS/Fargate, EC2, RDS Aurora, Lambda, S3, CloudFront, IAM, Route 53, VPC, ALB/NLB, DynamoDB, OpenSearch, CodePipeline, WAF, KMS, EventBridge, Redshift, Cognito, SES/SNS/SQS, ACM, SSM, CloudFormation, CloudWatch), GCP (GKE, Compute Engine, Pub/Sub, Firestore, Speech-to-Text), Azure (AKS, Blob Storage, Cosmos DB, Azure AD, Azure VM), Heroku, Bare-metal/VPS (Hetzner, OVHcloud, Contabo, DigitalOcean), Multi-cloud Provider Abstraction, Hybrid Cloud]
-    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi]
+    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
 
   - category: Containers, Orchestration & IaC
     items: [Kubernetes (k3s, k0s, MicroK8s HA, bare-metal, EKS/AKS/GKE), Docker, Docker Compose, Helm, KEDA, VPA, Rancher RemoteDialer, Container Registries, Terraform v1.0+ (multi-cloud, modular), Ansible, GitOps, Cloud-Init, Packer, AWS CloudFormation]
-    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi]
+    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
 
   - category: CI/CD & Developer Experience
     items: [GitHub Actions (self-hosted runners/ARC), GitLab CI/CD (self-hosted), Drone CI, CircleCI, Jenkins, CodeBuild/CodePipeline, CI/CD Pipeline Design, Developer Experience]
-    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi]
+    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
 
   - category: Networking
     items: [VPC/VNet Design, Subnetting & Routing, VPC Peering, Overlay/mesh networking, Envoy Proxy, Traefik v2 (OIDC, middleware), Cert-Manager, Cloudflare (DNS, CDN, WAF, Tunnels), MetalLB, Nginx, Load Balancers (ALB/NLB), DNS (Route 53, Cloudflare, BIND), Firewalls/WAF, SOCKS proxy, CGNAT]
     sources: [source, exnaton, opensc, shikho, datapilot, kagi]
 
   - category: Security & Compliance
-    items: [Security Best Practices & Frameworks, DevSecOps, Envelope Encryption (KEK/DEK, AES-256-GCM), Argon2id, HashiCorp Vault, Secrets Management & Rotation, HMAC Message Signing, SSRF Protection, Kyverno (Policy-as-Code), Zitadel (SSO/OIDC), k8s-replicator, RBAC, Network Policies, Pod Security Standards, IAM Least-Privilege, KMS & Encryption at Rest, WAF, Vulnerability Management, PCI Compliance, Audit Logging, OIDC, OAuth 2.0, MFA Policy Enforcement, JWT Token Validation (JWKS, Issuer/Audience Checks), API-Key Lifecycle Management, Nonce Replay Protection, Token-Exchange Registration]
-    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, shikho, audacity, datapilot, kagi]
+    items: [Security Best Practices & Frameworks, DevSecOps, Envelope Encryption (KEK/DEK, AES-256-GCM), Argon2id, HashiCorp Vault, Secrets Management & Rotation, HMAC Message Signing, SSRF Protection, Kyverno (Policy-as-Code), Zitadel (SSO/OIDC), k8s-replicator, RBAC, Network Policies, Pod Security Standards, IAM Least-Privilege, KMS & Encryption at Rest, WAF, Vulnerability Management, PCI Compliance, Audit Logging, OIDC, OAuth 2.0, MFA Policy Enforcement, JWT Token Validation (JWKS, Issuer/Audience Checks), API-Key Lifecycle Management, Nonce Replay Protection, Token-Exchange Registration, STRIDE Threat Modelling, Audit-Ready Delivery]
+    sources: [source, oneleet, exnaton, optimizely, zipdev, oscilar, greenbone, opensc, shikho, audacity, datapilot, kagi, allchrono]
 
   - category: Integration Development & Data Processing
     items: [Third-Party API Integration, Webhooks, Data Synchronization, Custom Tooling, CRUD Operations, ETL Pipelines, Data Migration, JSON/XLSX/CSV Manipulation, Large Datasets, Import/Export Processing]
@@ -153,7 +160,7 @@ skills:
 
   - category: Testing & Quality
     items: [RSpec, JUnit, Mockito, TDD/BDD, Table-Driven Tests, Unit / Integration / E2E Testing, Test Automation, CI Test Gates, Code Review Standards, Pair Programming, Clean Code, FactoryBot, SimpleCov, CI/CD Testing, Test Coverage 90%+, Design Documentation]
-    sources: [source, zipdev, greenbone, opensc, cognizant, audacity, kagi]
+    sources: [source, zipdev, greenbone, opensc, cognizant, audacity, kagi, allchrono]
 
   - category: Solutions Architecture & Customer Onboarding
     items: [Customer-Facing Technical Roles, Solution Design, Integration Architecture, Migration Leadership, Technical Discovery, Pre-Sales Scoping, Workshops & Enablement, LLD to HLD System Design, Multi-Project Management, Technical Documentation]
@@ -165,16 +172,16 @@ skills:
 
   - category: Technical Leadership
     items: [Architecture Guidance, End-to-End Ownership, Cross-Functional Leadership, Mentoring Engineers, Design Reviews, Agile/Scrum, Managing 15+ Engineer Teams, Hiring & Team Standards, Delivery Accountability, Code Reviews & Coding Standards, Clean Code Principles, Design Patterns, Modular Architecture, Identifying Skill Gaps & Team Training, Technical Workshops & Knowledge Sharing, Client-Facing Requirement Scoping, On-Time Project Delivery, Sprint Planning, Stakeholder Communication]
-    sources: [source, zipdev, optimizely, cognizant, shikho, audacity, kagi]
+    sources: [source, zipdev, optimizely, cognizant, shikho, audacity, kagi, allchrono]
 
   - category: Scripting & Automation
     items: [Bash (infrastructure automation, backup/restore, health checks), Python (monitoring agents, DB tooling, ML data pipelines)]
-    sources: [source, exnaton, optimizely, shikho, kagi]
+    sources: [source, exnaton, optimizely, shikho, kagi, allchrono]
 
 experience:
   - company: BareMetalCloud
     roles:
-      - {title: Founding Platform Engineer, sources: [fieldnation, cognizant, shikho, datapilot, strativ, kagi]}
+      - {title: Founding Platform Engineer, sources: [fieldnation, cognizant, shikho, datapilot, strativ, kagi, allchrono]}
       - {title: Senior Platform Engineer, sources: [source, oneleet, optimizely, optimizely_ssc, oscilar, greenbone, opensc]}
       - {title: Senior Platform Engineer & Fullstack Architect, sources: [exnaton]}
       - {title: Senior Backend Engineer, sources: [zipdev]}
@@ -186,31 +193,31 @@ experience:
       Greenfield founding-engineer role: designed and built a bare-metal cloud and application platform for AI agents from scratch — the compute layer agents provision, deploy isolated workloads on, and self-manage at runtime through purpose-built APIs.
     highlights:
       - text: "Founding engineer working directly with the founder-CEO on a greenfield cloud and application platform built for AI agents; led the discovery, definition, and delivery of ~200 REST API endpoints across 16 bounded domains in Go (Fiber) with a React frontend on PostgreSQL, TimescaleDB, and Redis, defining the service contracts, per-tenant quotas, usage metering, and error model that product teams and agents build on, shipping at high velocity using AI-native (Claude Code) development workflows"
-        sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, fieldnation, cognizant, shikho, strativ, kagi]
+        sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, fieldnation, cognizant, shikho, strativ, kagi, allchrono]
       - text: "Closed the managed-database epic: shipped PostgreSQL 1.1.0 and MariaDB 1.0.0/1.1.0 on operator-native CRDs — a reconciled Database/User/Grant surface with escrowed per-user secrets — and proved MariaDB point-in-time recovery live with a recovery drill that restored every pre-target row and rejected the poison rows; the catalog mirror carries the SQL grammar behind a key-loss battery, and the create-only provisioning law is wired end to end"
         sources: [source]
       - text: "Hardened the verification-drill subsystem end to end — BYOV agent install fallback (checksum-verified binary transfer over ssh, systemd unit restart handling, stale-identity cleanup, redacted evidence logs) and enrollment-token fixes across the import/install/restart paths — and shipped the usage-metering guard (per-org cache, limiter, drill, telemetry) plus deploy-lane seal stamps and zero-agent tunnel status on the status page"
         sources: [source]
       - text: "Full-stack ownership end to end: designed the API surface and service boundaries in Go, built the React/TypeScript frontend consuming them, and ran the services in production with Prometheus metrics and alerting"
         sources: [strativ]
-      - text: "Built the platform as a testable E2E product — table-driven Go unit tests, integration tests against real cloud-provider SDKs, and CI gates running the full suite per change"
-        sources: [greenbone, strativ]
+      - text: "Runs an AI-native development setup daily (Claude Code, Codex, MCP servers, agent skills) and built the platform as a testable E2E product — table-driven Go unit tests, integration tests against real cloud-provider SDKs, and CI gates running the full suite per change, so AI-assisted code ships under the same review bar as hand-written code"
+        sources: [greenbone, strativ, allchrono]
       - text: "Designed and optimized PostgreSQL schemas and TimescaleDB hypertables for high-volume VM-state, agent telemetry, and job-step tracking data, tuned for append-heavy, low-latency writes"
         sources: [oscilar, oneleet, greenbone]
       - text: "Built a unified multi-cloud provider abstraction with hands-on integration across all three major clouds — AWS EC2, GCP Compute Engine, Azure VMs, and bare-metal/VPS providers (Contabo, Multipass), with live credential validation, encrypted secret storage, per-provider options APIs (regions, instance types, images), capacity planning, and per-tenant quota enforcement"
-        sources: [source, oneleet, optimizely, exnaton, opensc, shikho, datapilot, kagi]
+        sources: [source, oneleet, optimizely, exnaton, opensc, shikho, datapilot, kagi, allchrono]
       - text: "Owned infrastructure-as-code and automation for the platform: Terraform modules for reproducible environments, multi-platform container builds (Docker/Helm), and Python/Bash provisioning tooling"
         sources: [opensc]
-      - text: "Engineered an application platform provisioning hard-isolated runtime environments on bare-metal nodes, abstracting k3s, k0s, and MicroK8s behind a common interface — parallel provisioning, JIT node joining, HA multi-master topology, handling 30+ concurrency edge cases across distributed backend instances"
-        sources: [source, oneleet, exnaton, oscilar, greenbone, opensc, shikho, datapilot, strativ, kagi]
+      - text: "Engineered an application platform provisioning hard-isolated runtime environments on bare-metal nodes, abstracting k3s, k0s, and MicroK8s behind a common interface — Asynq job orchestration and a distributed state machine built for diagnosability, parallel provisioning, JIT node joining, HA multi-master topology, handling 30+ concurrency edge cases across distributed backend instances"
+        sources: [source, oneleet, exnaton, oscilar, greenbone, opensc, shikho, datapilot, strativ, kagi, allchrono]
       - text: "Built a cross-cloud overlay/mesh network (provider-agnostic: VPC, mesh, auto network types) enabling secure VM-to-VM connectivity across heterogeneous clouds, with Envoy proxy providing unified routing across the fleet"
-        sources: [source, exnaton, datapilot, kagi]
-      - text: "Designed a reverse-tunnel agent system for remote management — agents run inside user compute with zero inbound ports and the platform dials back on demand; covers multi-platform binary distribution (Helm, curl-install), capability discovery, heartbeat health monitoring, and cryptographically safe token-exchange registration"
-        sources: [source, shikho, datapilot, strativ, kagi]
-      - text: "Built the platform's own API credential and token layer and implemented multi-tenant isolation and security: API-key issuance with rotation grace periods and emergency revocation, HMAC-signed requests with nonce replay protection, a token-exchange registration handshake for agents, envelope encryption (KEK/DEK, AES-256-GCM) for field-level data, a zero-knowledge vault with Argon2id key derivation, SSRF protection, HMAC message signing with nonce replay protection, and API-key lifecycle management with rotation grace periods and emergency revocation"
-        sources: [source, oneleet, oscilar, greenbone, opensc, cognizant, shikho, datapilot, strativ, kagi]
+        sources: [source, exnaton, datapilot, kagi, allchrono]
+      - text: "Designed a reverse-tunnel agent system for remote management — agents run inside user compute with zero inbound ports and the platform dials back on demand; covers multi-platform binary distribution (Helm, curl-install), capability discovery, heartbeat health monitoring, and a cryptographically safe token-exchange registration handshake so agents join without long-lived shared secrets"
+        sources: [source, shikho, datapilot, strativ, kagi, allchrono]
+      - text: "Designed the agent credential layer against SSRF, replay, and key-compromise threats (STRIDE); built the platform's own API credential and token layer and implemented multi-tenant isolation and security: API-key issuance with rotation grace periods and emergency revocation, HMAC-signed requests with nonce replay protection, a token-exchange registration handshake for agents, envelope encryption (KEK/DEK, AES-256-GCM) for field-level data, a zero-knowledge vault with Argon2id key derivation, SSRF protection, HMAC message signing with nonce replay protection, and API-key lifecycle management with rotation grace periods and emergency revocation"
+        sources: [source, oneleet, oscilar, greenbone, opensc, cognizant, shikho, datapilot, strativ, kagi, allchrono]
       - text: "Implemented observability end-to-end: Prometheus metrics across agent connections, VM states, and tunnel operations; distributed tracing; PagerDuty/Slack alerting with severity-based routing; TimescaleDB-backed job step tracking for diagnosability; treated reliability as a product feature with SLOs and incident runbooks"
-        sources: [source, oneleet, exnaton, oscilar, opensc, shikho, datapilot, kagi]
+        sources: [source, oneleet, exnaton, oscilar, opensc, shikho, datapilot, kagi, allchrono]
       - text: "Built queue-based job orchestration with Asynq (distributed job queues) and a distributed state machine designed for diagnosability and recovery, handling 30+ concurrency edge cases across distributed backend instances — heavy concurrent Go using goroutines, channels, and context cancellation"
         sources: [source, oneleet, oscilar, greenbone, cognizant, strativ]
       - text: "Practiced clean code and rigorous code review on a public-API surface: REST contracts, versioning, and error models consumed by external integrators"
@@ -226,34 +233,34 @@ experience:
     projects:
       - name: Multi-cloud substrate
         highlights:
-          - {text: "Unified provider abstraction across AWS, GCP, Azure, and bare-metal/VPS with encrypted credential management and per-tenant quota", sources: [source, oneleet, optimizely, exnaton, kagi]}
-        sources: [source, oneleet, optimizely, exnaton, kagi]
+          - {text: "Unified provider abstraction across AWS, GCP, Azure, and bare-metal/VPS with encrypted credential management and per-tenant quota", sources: [source, oneleet, optimizely, exnaton, kagi, allchrono]}
+        sources: [source, oneleet, optimizely, exnaton, kagi, allchrono]
       - name: Isolated runtime environments for agents
         highlights:
-          - {text: "Hard-isolated environments on bare-metal abstracting k3s/k0s/MicroK8s, handling 30+ concurrency edge cases", sources: [source, exnaton, kagi]}
-        sources: [source, exnaton, kagi]
+          - {text: "Hard-isolated environments on bare-metal abstracting k3s/k0s/MicroK8s, handling 30+ concurrency edge cases", sources: [source, exnaton, kagi, allchrono]}
+        sources: [source, exnaton, kagi, allchrono]
       - name: Cross-cloud mesh networking
         highlights:
-          - {text: "Provider-agnostic overlay network with Envoy proxy for unified routing across heterogeneous clouds", sources: [source, exnaton, kagi]}
-        sources: [source, exnaton, kagi]
+          - {text: "Provider-agnostic overlay network with Envoy proxy for unified routing across heterogeneous clouds", sources: [source, exnaton, kagi, allchrono]}
+        sources: [source, exnaton, kagi, allchrono]
       - name: Agent-based remote management (reverse tunnel)
         highlights:
-          - {text: "Zero-inbound-port reverse-tunnel agent with heartbeat, capability discovery, and token-exchange registration", sources: [source, kagi]}
-        sources: [source, kagi]
+          - {text: "Zero-inbound-port reverse-tunnel agent with heartbeat, capability discovery, and token-exchange registration", sources: [source, kagi, allchrono]}
+        sources: [source, kagi, allchrono]
       - name: Multi-tenant security and zero-knowledge vault
         highlights:
-          - {text: "Envelope encryption, Argon2id vault, HMAC nonce-replay protection, SSRF protection, API-key rotation and revocation", sources: [source, oneleet, oscilar, greenbone, kagi]}
-        sources: [source, oneleet, oscilar, greenbone, kagi]
+          - {text: "Envelope encryption, Argon2id vault, HMAC nonce-replay protection, SSRF protection, API-key rotation and revocation", sources: [source, oneleet, oscilar, greenbone, kagi, allchrono]}
+        sources: [source, oneleet, oscilar, greenbone, kagi, allchrono]
       - name: Managed databases (PostgreSQL & MariaDB)
         highlights:
           - {text: "Operator-native CRDs with a reconciled Database/User/Grant surface, escrowed per-user secrets, and live-proven MariaDB point-in-time recovery via recovery drills", sources: [source]}
         sources: [source]
-    stack: [Golang (Fiber/Echo/Gin), Ruby on Rails 7, Python, JavaScript, TypeScript, React, Next.js, REST APIs, PostgreSQL, MariaDB, TimescaleDB, Redis, Asynq, Sidekiq, ActionCable, Stimulus JS, Tailwind CSS, k3s, k0s, MicroK8s, Docker, Helm, Terraform, AWS SDK, GCP SDK, Azure SDK, Envoy Proxy, Cloudflare Tunnels, Overlay Networking, OpenSearch, Prometheus, Distributed Tracing, Claude Code, Codex]
-    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, datapilot, strativ, kagi]
+    stack: [Golang (Fiber/Echo/Gin), Ruby on Rails 7, Python, JavaScript, TypeScript, React, Next.js, REST APIs, PostgreSQL, MariaDB, TimescaleDB, Redis, Asynq, Sidekiq, ActionCable, Stimulus JS, Tailwind CSS, k3s, k0s, MicroK8s, Docker, Helm, Terraform, AWS SDK, GCP SDK, Azure SDK, Envoy Proxy, Cloudflare Tunnels, Overlay Networking, OpenSearch, Prometheus, Distributed Tracing, Claude Code, Codex, Node.js]
+    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, datapilot, strativ, kagi, allchrono]
 
   - company: Kahf
     roles:
-      - {title: Infrastructure Lead / Platform Engineer, sources: [source, oneleet, optimizely, optimizely_ssc, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi]}
+      - {title: Infrastructure Lead / Platform Engineer, sources: [source, oneleet, optimizely, optimizely_ssc, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]}
       - {title: Infrastructure Manager, sources: [shikho]}
       - {title: Infrastructure Lead & DevOps Engineer, sources: [exnaton]}
       - {title: Platform Engineer, sources: [zipdev]}
@@ -265,29 +272,29 @@ experience:
       Operated a multi-cloud platform hosting production services across multiple product lines, with full ownership of infrastructure, observability, DevSecOps, and developer experience.
     highlights:
       - text: "Owned the full platform lifecycle on Hetzner bare-metal and OVHcloud hosting 10+ production services across 3 distinct product lines — operated the Azure AKS-based estate, then led its cloud transformation to bare-metal Kubernetes, reducing infrastructure cost 60%+ vs Azure AKS while maintaining 99.9%+ platform availability and setting the delivery, security, and on-call standards every service was held to"
-        sources: [source, oneleet, optimizely, exnaton, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, kagi]
-      - text: "Established a GitOps-driven delivery workflow using self-hosted GitLab CI/CD and Helm, with a private container registry, enabling fully automated, auditable deployments across production, staging, and development"
-        sources: [source, exnaton, zipdev, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi]
+        sources: [source, oneleet, optimizely, exnaton, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, kagi, allchrono]
+      - text: "Established a GitOps-driven delivery workflow using self-hosted GitLab CI/CD and Helm, with a private container registry so every production change traces to a merge request, enabling fully automated, auditable deployments across production, staging, and development"
+        sources: [source, exnaton, zipdev, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
       - text: "Ran PostgreSQL in production via CloudNativePG with WAL archiving and point-in-time recovery; automated backup and disaster recovery with restore verification, plus MariaDB Operator HA failover; tuned queries and indexing, reducing average response times by 40%"
         sources: [source, oneleet, zipdev, oscilar, greenbone, shikho, kagi]
-      - text: "Stood up the full observability stack (Prometheus, Grafana, Loki, Tempo for distributed tracing, Alertmanager) with SLO dashboards, correlation IDs for request tracing, and incident runbooks/post-mortems that standardized triage and cut MTTR; developed data-backed operational insights supporting capacity planning and cost modelling across the platform"
-        sources: [source, oneleet, exnaton, optimizely_ssc, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, kagi]
+      - text: "Stood up the full observability stack (Prometheus, Grafana, Loki, Tempo for distributed tracing, Alertmanager) with SLO dashboards, log-based alerting, correlation IDs for request tracing, and incident runbooks/post-mortems that standardized triage and cut MTTR; developed data-backed operational insights supporting capacity planning and cost modelling across the platform"
+        sources: [source, oneleet, exnaton, optimizely_ssc, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, kagi, allchrono]
       - text: "Acted as primary on-call engineer, authoring incident response runbooks and post-mortem templates that reduced mean time to recovery by standardizing triage procedures across all production services"
-        sources: [source, optimizely, shikho, audacity, datapilot, kagi]
+        sources: [source, optimizely, shikho, audacity, datapilot, kagi, allchrono]
       - text: "Rolled out centralized identity on Zitadel (OIDC/OAuth 2.0) across 10+ production services and 3 product lines — configured clients and redirect flows, enforced MFA login policies, and placed Traefik OIDC middleware in front to validate JWTs against the IdP's JWKS with issuer/audience checks — alongside DevSecOps controls: Kyverno policy-as-code (pod security standards, resource validation), HashiCorp Vault and k8s-replicator for secret management, RBAC, and network policies"
-        sources: [source, oneleet, exnaton, oscilar, opensc, shikho, audacity, datapilot, kagi]
+        sources: [source, oneleet, exnaton, oscilar, opensc, shikho, audacity, datapilot, kagi, allchrono]
       - text: "Migrated existing user accounts into the IdP (Zitadel) with a staged cutover, legacy-login fallback, and pre/post reconciliation of accounts"
         sources: [kagi]
       - text: "Set org-wide platform governance standards: 100+ Terraform and Ansible modules as reusable IaC and 30+ Bash/Python automation scripts covering provisioning, data migration, backup/restore, restore verification, and health monitoring, with runbook/SOP documentation for every production service"
-        sources: [source, optimizely, exnaton, opensc, shikho, audacity, datapilot, kagi]
+        sources: [source, optimizely, exnaton, opensc, shikho, audacity, datapilot, kagi, allchrono]
       - text: "Implemented multiple Kubernetes operators and platform tooling in Golang to automate repetitive operations and improve developer experience for the engineering team"
-        sources: [source, oneleet, oscilar, greenbone, shikho, audacity, datapilot, strativ, kagi]
+        sources: [source, oneleet, oscilar, greenbone, shikho, audacity, datapilot, strativ, kagi, allchrono]
     stack: [Golang, Ruby on Rails 6-7, Python, Bash, PostgreSQL (CloudNativePG), Redis, Sidekiq, Terraform, Ansible, Helm, GitOps, GitLab CI/CD, MicroK8s, Kubernetes, Traefik, Cert-Manager, Prometheus, Grafana, Loki, Tempo, CloudNativePG, MariaDB Operator, MongoDB, OpenEBS, Kyverno, Zitadel, KEDA, Docker]
-    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, strativ, kagi]
+    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
 
   - company: BitByte Technology
     roles:
-      - {title: Software Architect, sources: [source, shikho, audacity, datapilot, strativ, kagi]}
+      - {title: Software Architect, sources: [source, shikho, audacity, datapilot, strativ, kagi, allchrono]}
       - {title: Software Architect (Part-time), sources: [optimizely, optimizely_ssc]}
       - {title: Software Architect, sources: [zipdev]}
     location: Dhaka, Bangladesh (Hybrid, concurrent)
@@ -302,25 +309,30 @@ experience:
       - text: "Shipped production Next.js (React) frontend work alongside the backend — comfortable moving across the stack"
         sources: [strativ]
       - text: "Handled everything from the SaaS platform to the SaaS admin, including inventory management, complex business/merchant setup, payment aggregation across multiple gateways with signature-verified, idempotent webhooks, and continuous monitoring"
-        sources: [source, cognizant, shikho, kagi]
+        sources: [source, cognizant, shikho, kagi, allchrono]
       - text: "Architected Bitcommerce using Ruby on Rails with the Spree extension, designing multi-tenant architecture (apartment gem) for per-shop data isolation while maintaining shared core platform code"
         sources: [zipdev]
+      - text: "Architected Bitcommerce, a multi-tenant e-commerce SaaS builder, on NestJS (TypeScript): DDD module boundaries per bounded context, auth guards enforcing tenant isolation, interceptors for validation, audit logging, and correlation IDs, and event-driven integration with the commerce core via NestJS event emitters and Redis-backed queues"
+        sources: [allchrono]
+
+      - text: "Built the Next.js (App Router, React Server Components) storefront and admin: server-rendered catalog and product pages for SEO and Core Web Vitals, client components only where interactivity required"
+        sources: [allchrono]
       - text: "Implemented complex e-commerce features including inventory management, product variants, dynamic pricing, and multi-payment gateway integration (Stripe, PayPal)"
         sources: [zipdev]
       - text: "Built Rails API endpoints consumed by a TypeScript + Next.js frontend following the JSON:API spec with proper serialization, versioning, and documentation; frontend used Tailwind CSS and Stimulus JS"
         sources: [zipdev]
       - text: "Developed a recommendation engine using background jobs processing user behavior and shopping-pattern data with ML-assisted product suggestions; provided highly customizable options to shop owners and end users"
-        sources: [source, zipdev, shikho, audacity, kagi]
+        sources: [source, zipdev, shikho, audacity, kagi, allchrono]
       - text: "Led technical discovery and solution design for integrations with payment gateways, shipping providers, and third-party marketing tools via REST APIs; performed pre-sales scoping to assess integration feasibility and migration scope"
         sources: [optimizely, optimizely_ssc]
       - text: "Designed data-migration strategies for merchants onboarding onto the platform, handling product catalogs, customer data, and order history across JSON, CSV, and XLSX formats — large-scale analytics data integration in a multi-tenant MarTech environment; facilitated merchant enablement sessions"
         sources: [optimizely, optimizely_ssc]
-    stack: [Ruby on Rails 7, Spree Commerce, Next.js, JavaScript, TypeScript, Python, REST APIs, JSON:API, JSON, CSV, XLSX, PostgreSQL, Redis, Sidekiq, RSpec, Stimulus JS, Tailwind CSS, AWS, GCP, Hetzner, Contabo]
-    sources: [source, optimizely, optimizely_ssc, zipdev, fieldnation, cognizant, shikho, audacity, datapilot, strativ, kagi]
+    stack: [Ruby on Rails 7, Spree Commerce, Next.js, JavaScript, TypeScript, Python, REST APIs, JSON:API, JSON, CSV, XLSX, PostgreSQL, Redis, Sidekiq, RSpec, Stimulus JS, Tailwind CSS, AWS, GCP, Hetzner, Contabo, NestJS, Node.js, React]
+    sources: [source, optimizely, optimizely_ssc, zipdev, fieldnation, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
 
   - company: SmartFinancial
     roles:
-      - {title: Full Stack Engineer, sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, shikho, datapilot, strativ, kagi]}
+      - {title: Full Stack Engineer, sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, shikho, datapilot, strativ, kagi, allchrono]}
       - {title: Senior Backend Engineer, sources: [zipdev]}
       - {title: Full Stack Engineer, sources: [optimizely_ssc]}
       - {title: DevOps & Full Stack Engineer, sources: [opensc]}
@@ -332,9 +344,9 @@ experience:
       Backend and full-stack work for a leading US digital insurance marketplace — Rails monolith features, third-party integrations, data pipelines, and DevSecOps.
     highlights:
       - text: "Developed and maintained Ruby on Rails backend services with comprehensive RSpec test coverage (90%+) for a leading US digital insurance marketplace"
-        sources: [source, oneleet, optimizely, exnaton, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, strativ, kagi]
+        sources: [source, oneleet, optimizely, exnaton, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, strativ, kagi, allchrono]
       - text: "Built reliable third-party API integrations (Slack, Facebook, Close CRM) with data synchronization, retry logic, and error handling across the core platform"
-        sources: [source, oneleet, optimizely, oscilar, greenbone, opensc, cognizant, shikho, audacity, kagi]
+        sources: [source, oneleet, optimizely, oscilar, greenbone, opensc, cognizant, shikho, audacity, kagi, allchrono]
       - text: "Built complex business logic using Rails service objects for an insurance quote comparison engine with real-time pricing API integrations"
         sources: [zipdev]
       - text: "Implemented Rails background job processing with Sidekiq for async workflows handling 100K+ daily jobs"
@@ -342,21 +354,21 @@ experience:
       - text: "Optimized PostgreSQL queries, implemented proper indexing and connection pooling, and reduced database response times by 40% through query optimization"
         sources: [zipdev]
       - text: "Processed and transformed large datasets (JSON, CSV) through ETL pipelines for data migration, reporting, and analytics synchronization — working directly with Redshift as the data warehouse backend"
-        sources: [source, oneleet, optimizely, optimizely_ssc, kagi]
+        sources: [source, oneleet, optimizely, optimizely_ssc, kagi, allchrono]
       - text: "Redesigned the CI/CD pipeline using Drone CI, Packer, and CodeBuild to produce immutable container images, cutting release cycle time from 40+ minutes to under 10 and enabling multiple deployments per day"
-        sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi]
+        sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
       - text: "Provisioned and managed AWS infrastructure (ECS Fargate, RDS Aurora, CloudFront, ALB, WAF, Redshift, ElastiCache) using Terraform across production, staging, and development"
-        sources: [source, exnaton, opensc, shikho, audacity, datapilot, kagi]
+        sources: [source, exnaton, opensc, shikho, audacity, datapilot, kagi, allchrono]
       - text: "Applied DevSecOps controls: IAM least-privilege policies, KMS encryption at rest, AWS Secrets Manager, WAF rule sets, and SSM Parameter Store for centralized configuration"
         sources: [source, oneleet, exnaton, oscilar, opensc, shikho, audacity, datapilot, kagi]
       - text: "Worked with TypeScript in React components and integrated Stimulus JS for lightweight frontend interactivity"
         sources: [zipdev]
     stack: [Ruby on Rails 7, RSpec, Sidekiq, JavaScript, TypeScript, Python, React.js, Stimulus JS, REST APIs, JSON, CSV, MySQL, PostgreSQL, Docker, AWS (ECS/Fargate, RDS Aurora, CloudFront, ALB, WAF, Lambda, S3, Redshift, ElastiCache, KMS, ACM, SSM), Terraform, Drone CI, Packer, GCP]
-    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, kagi]
+    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, kagi, allchrono]
 
   - company: Berlingske Media (24Syv)
     roles:
-      - {title: DevOps & Lead Backend Engineer, sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, opensc, shikho, datapilot, strativ, kagi]}
+      - {title: DevOps & Lead Backend Engineer, sources: [source, oneleet, optimizely, exnaton, oscilar, greenbone, opensc, shikho, datapilot, strativ, kagi, allchrono]}
       - {title: Lead Backend Engineer, sources: [zipdev]}
     location: Denmark (Remote)
     start_date: 2022-01
@@ -366,11 +378,11 @@ experience:
       Real-time Danish news and podcast platform — backend development, event-driven microservices, ML-assisted audio processing, and third-party data integrations.
     highlights:
       - text: "Led DevOps automation and backend development for 24Syv, a real-time Danish news and podcast platform, designing microservices in Ruby on Rails and Golang (backed by PostgreSQL, MongoDB, and Redis) on Kubernetes on AWS, with Kafka for event streaming and Elasticsearch/OpenSearch for full-text content search — decomposed the Rails monolith incrementally, extracting audio-ingestion and recommendation services into Go behind Kafka event contracts while the Rails core kept serving traffic"
-        sources: [source, oneleet, optimizely, exnaton, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi]
+        sources: [source, oneleet, optimizely, exnaton, zipdev, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
       - text: "Developed Rails API serving real-time content with WebSocket integration via ActionCable for live news updates and podcast streaming"
         sources: [zipdev]
-      - text: "Built a podcast recommendation engine with ML-assisted audio processing pipelines using Python and Google Speech-to-Text (production GCP pipelines), enabling automated topic clustering and personalised podcast recommendations based on spoken audio content"
-        sources: [source, oneleet, optimizely, exnaton, zipdev, opensc, shikho, audacity, datapilot, strativ, kagi]
+      - text: "Built a podcast recommendation engine with ML-assisted audio processing pipelines using Python and Google Speech-to-Text on GCP (Pub/Sub-triggered jobs), enabling automated topic clustering and personalised podcast recommendations based on spoken audio content"
+        sources: [source, oneleet, optimizely, exnaton, zipdev, opensc, shikho, audacity, datapilot, strativ, kagi, allchrono]
       - text: "Implemented Elasticsearch integration via Rails for full-text content search with typo tolerance, faceting, and real-time indexing"
         sources: [zipdev]
       - text: "Developed Rails background processing for RSS feed consumption, social media API integration (Twitter, Facebook), and analytics data processing"
@@ -378,17 +390,17 @@ experience:
       - text: "Provisioned AWS infrastructure (ECS, ECR, S3, CloudFront, ElastiCache) via Terraform and operated the platform with Grafana monitoring"
         sources: [opensc]
       - text: "Consumed real-time data from Superfeedr RSS feeds, Twitter and Facebook APIs, and Mixpanel for user analytics with reliable ingestion, retry, and backpressure handling under bursty load; monitored platform health via Grafana and managed Getstream-powered activity feeds"
-        sources: [source, oscilar, greenbone, opensc, cognizant, audacity, kagi]
+        sources: [source, oscilar, greenbone, opensc, cognizant, audacity, kagi, allchrono]
       - text: "Designed the database schema for high-write workloads with proper indexing, partitioning, and read replica configuration"
         sources: [zipdev]
       - text: "Developed 20+ Python automation scripts and ML-assisted audio processing pipelines"
         sources: [source, optimizely, opensc, shikho, kagi]
-    stack: [Ruby on Rails 6, Golang, Python, Java Spring Boot, Node.js, Kubernetes, Kafka, Elasticsearch, OpenSearch, PostgreSQL, MongoDB, MySQL, Redis, RSpec, Grafana, Getstream, Google Speech-to-Text, AWS (ECS, ECR, S3, CloudFront, ElastiCache), Drone CI]
-    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, kagi]
+    stack: [Ruby on Rails 6, Golang, Python, Java Spring Boot, Node.js, Kubernetes, Kafka, Elasticsearch, OpenSearch, PostgreSQL, MongoDB, MySQL, Redis, RSpec, Grafana, Getstream, Google Speech-to-Text, AWS (ECS, ECR, S3, CloudFront, ElastiCache), Drone CI, Pub/Sub]
+    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, kagi, allchrono]
 
   - company: Seedrs (acquired by Republic)
     roles:
-      - {title: Solution Architect, sources: [source, exnaton, shikho, kagi]}
+      - {title: Solution Architect, sources: [source, exnaton, shikho, kagi, allchrono]}
       - {title: Solutions Architect (Contract), sources: [oneleet, optimizely]}
       - {title: Solution Architect, sources: [zipdev, optimizely_ssc]}
     location: United Kingdom (Remote)
@@ -405,17 +417,17 @@ experience:
       - text: "Led discovery and execution of data-migration projects from external platforms: gathered requirements, analyzed source export capabilities, and wrote custom migration scripts for asset and metadata transfer"
         sources: [source, oneleet, optimizely]
       - text: "Defined a platform scalability roadmap including database partitioning, caching strategies, and service boundary planning; introduced Datadog-based observability (APM, custom metrics) for the Rails platform; worked hands-on with Looker for business intelligence and data exploration"
-        sources: [source, oneleet, optimizely, optimizely_ssc, zipdev, shikho, audacity, kagi]
+        sources: [source, oneleet, optimizely, optimizely_ssc, zipdev, shikho, audacity, kagi, allchrono]
       - text: "Championed Rails security enhancements for financial services including audit logging, PCI compliance, and sensitive data protection"
         sources: [zipdev]
       - text: "Took end-to-end ownership of architectural decisions from design through implementation, considering long-term maintenance; advocated customer needs back to Product and Engineering"
         sources: [oneleet, optimizely, zipdev]
     stack: [Ruby on Rails 6, PostgreSQL, MySQL, Python, REST APIs, JSON, CSV, AWS ECS, Firebase, Docker, Datadog, Looker, React.js]
-    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, fieldnation, shikho, audacity, kagi]
+    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, fieldnation, shikho, audacity, kagi, allchrono]
 
   - company: MonstarLab Bangladesh
     roles:
-      - {title: Backend Lead / Software Architect, sources: [source, oneleet, optimizely, exnaton, optimizely_ssc, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi]}
+      - {title: Backend Lead / Software Architect, sources: [source, oneleet, optimizely, exnaton, optimizely_ssc, oscilar, greenbone, opensc, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]}
       - {title: Backend Lead / Software Architect, sources: [zipdev]}
       - {title: Engineering Manager, sources: [shikho]}
     location: Dhaka, Bangladesh
@@ -426,25 +438,27 @@ experience:
       Progressed from Technical Lead to Software Architect over 7 years; contributed to 20+ client projects across 5+ industry verticals while managing a cross-functional team of 15+ engineers across backend, DevOps, and QA in an Agile/Scrum environment.
     highlights:
       - text: "Progressed from Technical Lead to Software Architect over 7 years; delivered 20+ client projects across 5+ industries while managing and mentoring a cross-functional team of 15+ engineers across backend, DevOps, and QA"
-        sources: [source, oneleet, optimizely, exnaton, zipdev, oscilar, greenbone, opensc, shikho, audacity, datapilot, strativ, kagi]
+        sources: [source, oneleet, optimizely, exnaton, zipdev, oscilar, greenbone, opensc, shikho, audacity, datapilot, strativ, kagi, allchrono]
       - text: "Customer-facing architect and technical point of contact for client engagements: scoped requirements, defined the technical vision, ran technical discovery and solution design, and kept concurrent client engagements delivered on time, including migrations from legacy systems to modern platforms"
         sources: [source, oneleet, optimizely, audacity, strativ]
       - text: "Established Rails development standards including RSpec testing, CI/CD pipelines, code review standards, and performance optimization; mentored junior developers on best practices and system design"
         sources: [zipdev]
       - text: "Engineered core driver-matching, route optimisation, and dynamic-pricing microservices in Java Spring Boot and Golang for a high-traffic Uber competitor: REST APIs with Spring MVC, Hibernate/JPA persistence on PostgreSQL/MySQL, Redis caching for hot matching paths, and RabbitMQ-based async processing, deployed on AWS (EC2, RDS, ELB) with Jenkins CI"
-        sources: [source, exnaton, oscilar, greenbone, opensc, cognizant, shikho, datapilot, strativ, kagi]
+        sources: [source, exnaton, oscilar, greenbone, opensc, cognizant, shikho, datapilot, strativ, kagi, allchrono]
       - text: "Delivered Java Spring Boot backend systems for enterprise clients across banking, telecom, and commerce verticals — layered service architectures, Spring Data JPA repositories, Spring Security with OAuth2/JWT, Kafka event pipelines for asynchronous order and notification flows, and JUnit/Mockito test suites wired into CI gates"
         sources: [cognizant]
       - text: "Delivered an interactive runway-to-cart fashion video commerce platform in Golang and AngularJS, leveraging FFmpeg and AWS Elastic Transcoder to enable real-time product purchases directly from fashion runway videos"
-        sources: [source, shikho, kagi]
+        sources: [source, shikho, kagi, allchrono]
       - text: "Designed a Spotify-like Danish podcast service using Ruby on Rails, Golang, Kubernetes, Kafka, Elasticsearch/OpenSearch, and MongoDB, with ML-driven recommendations and Google Speech-to-Text for audio content indexing"
-        sources: [source, greenbone, shikho, datapilot, kagi]
+        sources: [source, greenbone, shikho, datapilot, kagi, allchrono]
       - text: "Designed PostgreSQL and MySQL schemas and optimized queries for high-volume transactional and analytics workloads across multiple client platforms"
         sources: [source, oneleet, oscilar]
       - text: "Built queue-based processing with RabbitMQ and Kafka for asynchronous job handling across microservices"
         sources: [source, oneleet, oscilar, opensc]
       - text: "Built and reviewed production Go code across 20+ client projects; established architecture, code-review, testing, design documentation, and CI standards adopted by the team; ran pair programming and knowledge-sharing sessions, identified skill gaps, and trained and upskilled engineers into senior roles through mentoring and design reviews"
-        sources: [greenbone, opensc, shikho, audacity]
+        sources: [greenbone, opensc, shikho, audacity, allchrono]
+      - text: "Shipped Node.js (NestJS, TypeScript) APIs with AngularJS frontends and Lambda/API Gateway on AWS for client platforms"
+        sources: [allchrono]
       - text: "Built custom integration tools in JavaScript and Python interfacing with external systems via REST APIs and third-party services; delivered CMS and marketing-technology solutions"
         sources: [source, oneleet, optimizely]
       - text: "Facilitated technical workshops and knowledge-transfer sessions so client teams could manage and extend their solutions independently"
@@ -452,25 +466,25 @@ experience:
     projects:
       - name: Ride-Sharing Platform
         highlights:
-          - {text: "Core driver-matching, route optimisation, and dynamic-pricing microservices in Java Spring Boot and Golang for a high-traffic Uber competitor — Spring MVC REST APIs, Hibernate/JPA on PostgreSQL/MySQL, Redis caching, RabbitMQ async processing, AWS (EC2, RDS, ELB) with Jenkins CI", sources: [source, exnaton, oscilar, greenbone, cognizant, kagi]}
+          - {text: "Core driver-matching, route optimisation, and dynamic-pricing microservices in Java Spring Boot and Golang for a high-traffic Uber competitor — Spring MVC REST APIs, Hibernate/JPA on PostgreSQL/MySQL, Redis caching, RabbitMQ async processing, AWS (EC2, RDS, ELB) with Jenkins CI", sources: [source, exnaton, oscilar, greenbone, cognizant, kagi, allchrono]}
         stack: [Java Spring Boot, Spring MVC, Hibernate/JPA, Golang, RabbitMQ, Jenkins, AWS EC2, RDS, ELB, Redis]
-        sources: [source, exnaton, oscilar, greenbone, cognizant, audacity, kagi]
+        sources: [source, exnaton, oscilar, greenbone, cognizant, audacity, kagi, allchrono]
       - name: Fashion Video Commerce
         highlights:
-          - {text: "Interactive runway-to-cart platform in Golang and AngularJS, leveraging FFmpeg and AWS Elastic Transcoder to enable real-time product purchases directly from fashion runway videos", sources: [source, kagi]}
+          - {text: "Interactive runway-to-cart platform in Golang and AngularJS, leveraging FFmpeg and AWS Elastic Transcoder to enable real-time product purchases directly from fashion runway videos", sources: [source, kagi, allchrono]}
         stack: [Golang, AngularJS, FFmpeg, AWS Elastic Transcoder]
-        sources: [source, audacity, kagi]
+        sources: [source, audacity, kagi, allchrono]
       - name: Podcast Platform (24Syv origin)
         highlights:
-          - {text: "Spotify-like Danish podcast service in Ruby on Rails, Golang, Kubernetes, Kafka, Elasticsearch, and MongoDB, with ML-driven recommendations and Google Speech-to-Text audio indexing", sources: [source, kagi]}
+          - {text: "Spotify-like Danish podcast service in Ruby on Rails, Golang, Kubernetes, Kafka, Elasticsearch, and MongoDB, with ML-driven recommendations and Google Speech-to-Text audio indexing", sources: [source, kagi, allchrono]}
         stack: [Ruby on Rails, Golang, Kubernetes, Kafka, Elasticsearch, MongoDB, Google Speech-to-Text]
-        sources: [source, audacity, kagi]
-    stack: [Ruby on Rails (4/5/6), Golang, Java (8/11/17/21), Java Spring Boot, Spring MVC, Spring Data JPA, Spring Security (OAuth2/JWT), Hibernate/JPA, Maven, Gradle, JUnit, Mockito, Swift (Vapor), AngularJS, JavaScript, Python, REST APIs, PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Kafka, Sidekiq, Docker, Kubernetes, AWS (EC2, S3, Lambda, SES, SNS, Elastic Transcoder, API Gateway, ELB), Jenkins, CircleCI, Nginx, FFmpeg]
-    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, strativ, kagi]
+        sources: [source, audacity, kagi, allchrono]
+    stack: [Ruby on Rails (4/5/6), Golang, Java (8/11/17/21), Java Spring Boot, Spring MVC, Spring Data JPA, Spring Security (OAuth2/JWT), Hibernate/JPA, Maven, Gradle, JUnit, Mockito, Swift (Vapor), AngularJS, JavaScript, Python, REST APIs, PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Kafka, Sidekiq, Docker, Kubernetes, AWS (EC2, S3, Lambda, SES, SNS, Elastic Transcoder, API Gateway, ELB), Jenkins, CircleCI, Nginx, FFmpeg, NestJS, Node.js]
+    sources: [source, oneleet, optimizely, optimizely_ssc, exnaton, zipdev, oscilar, greenbone, opensc, fieldnation, cognizant, shikho, audacity, datapilot, strativ, kagi, allchrono]
 
   - company: CodersTrust Bangladesh
     roles:
-      - {title: Full Stack Engineer, sources: [source, shikho, audacity, kagi]}
+      - {title: Full Stack Engineer, sources: [source, shikho, audacity, kagi, allchrono]}
       - {title: Full Stack Developer, sources: [zipdev]}
       - {title: Full Stack Engineer, sources: [optimizely]}
     location: Dhaka, Bangladesh
@@ -481,23 +495,23 @@ experience:
       Backend development for a multi-tenant EdTech platform serving students, mentors, administrators, and investors.
     highlights:
       - text: "Led backend development for a multi-tenant EdTech platform serving students, mentors, administrators, and investors; built with Ruby on Rails 4 on AWS"
-        sources: [source, optimizely, zipdev, opensc, cognizant, shikho, audacity, kagi]
+        sources: [source, optimizely, zipdev, opensc, cognizant, shikho, audacity, kagi, allchrono]
       - text: "Enabled real-time video mentoring via the Google Hangouts API with Rails backend WebSocket coordination"
-        sources: [source, optimizely, zipdev, opensc, audacity, kagi]
+        sources: [source, optimizely, zipdev, opensc, audacity, kagi, allchrono]
       - text: "Built interactive D3.js analytics dashboards with Rails backend data aggregation, supporting on-demand PDF and Excel export"
-        sources: [source, optimizely, audacity, kagi]
+        sources: [source, optimizely, audacity, kagi, allchrono]
       - text: "Implemented multi-tenant Rails architecture with the apartment gem for per-organization data isolation and shared platform features"
         sources: [zipdev]
       - text: "Integrated payment systems (Stripe, PayPal) and communication services (Twilio) through Rails service objects"
-        sources: [source, zipdev, audacity, kagi]
+        sources: [source, zipdev, audacity, kagi, allchrono]
       - text: "Deployed and managed Rails applications on Heroku with proper pipeline configuration and add-on integrations"
         sources: [zipdev]
     stack: [Ruby on Rails 4, PHP, PostgreSQL, AngularJS, jQuery, D3.js, Heroku, AWS (EC2, S3, Lambda, API Gateway, Elastic Transcoder), FFmpeg, Stripe, PayPal, Twilio]
-    sources: [source, optimizely, optimizely_ssc, zipdev, opensc, fieldnation, cognizant, shikho, audacity, kagi]
+    sources: [source, optimizely, optimizely_ssc, zipdev, opensc, fieldnation, cognizant, shikho, audacity, kagi, allchrono]
 
   - company: Epistocracy
     roles:
-      - {title: Full Stack Engineer, sources: [source, shikho, kagi]}
+      - {title: Full Stack Engineer, sources: [source, shikho, kagi, allchrono]}
       - {title: Co-founder & Backend Developer, sources: [zipdev]}
       - {title: Full Stack Engineer, sources: [optimizely]}
     location: USA (Remote)
@@ -508,9 +522,9 @@ experience:
       Co-founded and built a political social network from the ground up, leading a distributed team across the USA, Ukraine, and Israel.
     highlights:
       - text: "Co-founded and built a political social network from the ground up, leading a distributed team across the USA, Ukraine, and Israel"
-        sources: [source, optimizely, zipdev, opensc, shikho, kagi]
+        sources: [source, optimizely, zipdev, opensc, shikho, kagi, allchrono]
       - text: "Delivered real-time features using WebSocket and Server-Sent Events (SSE) with a Neo4j graph database for relationship-driven content discovery"
-        sources: [source, optimizely, zipdev, opensc, cognizant, kagi]
+        sources: [source, optimizely, zipdev, opensc, cognizant, kagi, allchrono]
       - text: "Implemented Rails-based graph database integration for social connections, content recommendations, and political interest mapping"
         sources: [zipdev]
       - text: "Designed a multi-language Rails application with i18n support for a global political discourse platform"
@@ -518,11 +532,11 @@ experience:
       - text: "Deployed on Heroku with proper scaling configuration, database backups, and monitoring"
         sources: [zipdev]
     stack: [Ruby on Rails 4, PostgreSQL, Neo4j, MySQL, MongoDB, AngularJS, RSpec, Heroku, DigitalOcean]
-    sources: [source, optimizely, optimizely_ssc, zipdev, opensc, cognizant, shikho, kagi]
+    sources: [source, optimizely, optimizely_ssc, zipdev, opensc, cognizant, shikho, kagi, allchrono]
 
   - company: Gosaily
     roles:
-      - {title: Full Stack Engineer, sources: [source, kagi]}
+      - {title: Full Stack Engineer, sources: [source, kagi, allchrono]}
       - {title: Full Stack Developer, sources: [zipdev]}
       - {title: Full Stack Engineer, sources: [optimizely]}
     location: Italy (Remote)
@@ -533,17 +547,17 @@ experience:
       Boat-trip booking platform serving Italian coastal communities.
     highlights:
       - text: "Developed a boat-trip booking platform serving Italian coastal communities using Ruby on Rails"
-        sources: [source, optimizely, zipdev, kagi]
+        sources: [source, optimizely, zipdev, kagi, allchrono]
       - text: "Implemented complex Google Maps marker clustering and dynamic event-search overlays via Rails geospatial queries"
         sources: [source, optimizely, zipdev]
       - text: "Built a booking management system with availability calendars, pricing rules, and payment processing"
         sources: [zipdev]
     stack: [Ruby on Rails 4, MySQL, jQuery, Google Maps API, PayPal, DigitalOcean]
-    sources: [source, optimizely, optimizely_ssc, zipdev, kagi]
+    sources: [source, optimizely, optimizely_ssc, zipdev, kagi, allchrono]
 
   - company: ICONSBD
     roles:
-      - {title: Junior Software Engineer, sources: [source, shikho, kagi]}
+      - {title: Junior Software Engineer, sources: [source, shikho, kagi, allchrono]}
       - {title: Junior Backend Developer, sources: [zipdev]}
       - {title: Junior Software Engineer, sources: [optimizely]}
     location: Dhaka, Bangladesh
@@ -554,17 +568,17 @@ experience:
       Delivered multiple client projects in Ruby on Rails within an Agile team.
     highlights:
       - text: "Delivered multiple client projects in Ruby on Rails 3 within an Agile team environment"
-        sources: [source, optimizely, zipdev, opensc, shikho, kagi]
+        sources: [source, optimizely, zipdev, opensc, shikho, kagi, allchrono]
       - text: "Contributed to Rails application development following MVC patterns and RESTful conventions"
         sources: [zipdev]
       - text: "Gained foundational experience in Rails development, database modeling with MySQL, and deployment with Nginx"
         sources: [zipdev]
     stack: [Ruby on Rails 3, MySQL, Nginx, Git]
-    sources: [source, optimizely, zipdev, opensc, shikho, kagi]
+    sources: [source, optimizely, zipdev, opensc, shikho, kagi, allchrono]
 
   - company: Telnet Communications
     roles:
-      - {title: Junior Support Engineer, sources: [source, optimizely, zipdev, shikho, kagi]}
+      - {title: Junior Support Engineer, sources: [source, optimizely, zipdev, shikho, kagi, allchrono]}
     location: Dhaka, Bangladesh
     start_date: 2011-01
     end_date: 2012-12
@@ -573,11 +587,11 @@ experience:
       NOC monitoring and enterprise network deployment across banking networks.
     highlights:
       - text: "Performed NOC monitoring, configured Nagios and BIND DNS servers, and deployed Linux servers and Cisco networking equipment across enterprise banking networks"
-        sources: [source, optimizely, shikho, datapilot, kagi]
+        sources: [source, optimizely, shikho, datapilot, kagi, allchrono]
       - text: "Supported Linux servers and networking equipment while beginning Rails self-study and open-source contributions"
         sources: [zipdev]
     stack: [Linux, Networking, Nagios, BIND DNS, Cisco]
-    sources: [source, optimizely, optimizely_ssc, zipdev, shikho, kagi]
+    sources: [source, optimizely, optimizely_ssc, zipdev, shikho, kagi, allchrono]
 
 education:
   - institution: Noakhali Science and Technology University
